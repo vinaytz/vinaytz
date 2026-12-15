@@ -1,44 +1,39 @@
-<h1 align="center">Hey 👋, I'm Vinay Tiwari</h1>  
-<h3 align="center">🚀 Developer | 🌌 Astrophile | 🛠️ Builder</h3>
+<img src="assets/hero.svg" width="100%" alt="Vinay Tiwari, software engineer. An editing timeline whose clips change from video editing to backend work.">
 
+hey, i am vinay. i edited videos for youtube channels for a long time, and then i started writing the software behind apps. now i work mostly on the backend, in go, typescript and python, and i still care a lot about how a product looks and feels to the person using it.
 
-### 🚀 About Me
+<br>
 
-- 🎯 Full Stack Developer (MERN + Python + C++)
-- 💡 Building smart systems that blend **hardware + software**
-- 🌌 Space and tech nerd | 🧠 Deep into OS, AI, and Embedded Dev
-- 🧱 Building real-world apps, not tutorial junk
-- 🎯 Ultimate goal: **Build a product that changes the game**
+<a href="https://play.google.com/store/apps/details?id=app.jugnu.jugnu">
+  <img src="assets/miureka.svg" width="100%" alt="Miureka: learn, forget nothing. A learning app with a green mascot called Miu.">
+</a>
 
-<img align="center" alt="GIF" height="200px" width="400px" src="https://media.tenor.com/YZPnGuPeZv8AAAAd/coding.gif" />
+**[miureka](https://play.google.com/store/apps/details?id=app.jugnu.jugnu)** is an android app that i built, a bit like duolingo but for dsa, aptitude and physics. the rounds are short and playful, and the app brings a topic back right before you would forget it. miu, the green creature with leaf ears, is the mascot, and i drew and animated him in code.
 
----
+<br>
 
-### 🧠 Tech Stack
+<img src="assets/speak.svg" width="100%" alt="Miureka Speak: read a topic, speak for up to three minutes, then see better word choices.">
 
-```ts
-const vinay = {
-  languages: ["JavaScript", "Python", "C++", "SQL"],
-  frameworks: ["React", "Next.js", "Node.js", "Flask"],
-  UI: ["TailwindCSS", "shadcn/ui", "Figma"],
-  tools: ["VS Code", "Git", "Postman", "Firebase"],
-  db: ["MongoDB", "PostgreSQL", "SQLite", "Prisma"],
-  currentlyLearning: ["System Design", "NextAuth", "OS Internals", "AI"],
-};
-```
+**miureka speak** is the app i am building next, for people who want to speak better in interviews and in everyday talk. you read a topic off a teleprompter, then speak about it for up to three minutes, and the app shows you better words for what you said. it is about speaking, not grammar.
 
----
+<br>
 
-### 🔥 My Projects
+### the tools i use
 
-📱 No-UI File Access App – Remote phone file access via browser
-💬 Chat App – Real-time Firebase chat
-🛠️ Widget System – Phone/laptop widgets with custom tools
-🌐 Job Portal – Built for UP candidates (UpJobYojana)
-🧠 Smart Door Lock – Arduino + Face Recognition + Flask
+| | |
+|---|---|
+| **languages** | Go, TypeScript, Python, C++, SQL |
+| **backend** | Node.js, Gin, gRPC, RabbitMQ |
+| **data** | PostgreSQL, MongoDB, Redis |
+| **frontend** | React, Next.js, Flutter |
+| **infra** | Docker, AWS S3 |
 
+### other things
 
+- [theme studio](https://extensions.vinaytz.com/theme-studio), a browser extension that gives leetcode and codeforces a new look. i built it with two friends.
+- i am starting to contribute to [jaeger](https://github.com/jaegertracing/jaeger), the distributed tracing project from the cncf.
+- i run a project development club, where i organise hackathons and mentor students.
 
-<p align="center">
-  🚀 Let's build something legendary.
-</p>
+<br>
+
+[vinaytz.com](https://vinaytz.com) &nbsp;&nbsp; [instagram](https://instagram.com/vinaytz)
